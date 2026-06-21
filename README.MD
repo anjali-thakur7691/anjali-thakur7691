@@ -1,0 +1,59 @@
+<h1 align="center">Hi 👋, I'm Anjali Thakur</h1>
+
+<h3 align="center">Frontend Developer | MCA Graduate | DSA • DBMS • AI Learner</h3>
+
+<p align="center">
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=25&duration=3000&center=true&vCenter=true&width=700&lines=Frontend+Developer;MCA+Graduate;React+Developer;Learning+DSA+DBMS+AI;Building+Creative+Projects" />
+</p>
+
+---
+
+## 👩‍💻 About Me
+
+<img align="right" alt="Coding Girl" width="350" src="https://media.giphy.com/media/LMcB8XospGZO8UQq87/giphy.gif">
+
+- 🌱 Learning **DSA, DBMS, AI**
+- 💻 Frontend Developer
+- ⚛️ React & Firebase Enthusiast
+- 🎓 MCA Graduate
+- 🚀 Open to Opportunities
+
+<br>
+
+## 🛠️ Tech Stack
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=html,css,js,react,python,java,mysql,firebase,git,github,vscode" />
+</p>
+
+---
+
+## 📊 GitHub Stats
+
+![](https://github-readme-stats.vercel.app/api?username=anjali-thakur7691&show_icons=true&theme=tokyonight)
+
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=anjali-thakur7691&layout=compact&theme=tokyonight)
+
+---
+
+## 🔥 GitHub Streak
+
+![](https://github-readme-streak-stats.herokuapp.com/?user=anjali-thakur7691&theme=tokyonight)
+
+---
+
+## 🏆 GitHub Trophies
+
+![](https://github-profile-trophy.vercel.app/?username=anjali-thakur7691&theme=tokyonight&no-frame=true)
+
+---
+
+## 🌐 Connect With Me
+
+<a href="https://www.linkedin.com/in/anjali-thakur-014911283">
+<img src="https://skillicons.dev/icons?i=linkedin" />
+</a>
+
+---
+
+⭐ Thanks for visiting my profile!
