@@ -27,6 +27,19 @@
 </p>
 
 ---
+## 🚀 Featured Projects
+
+### 🎓 Student Management System
+- HTML, CSS, JavaScript
+- Student records management system
+
+### 🧮 Modern Tkinter Calculator
+- Python Tkinter GUI Project
+- Scientific calculator features
+
+### 🌐 Portfolio Website
+- Responsive portfolio website
+- HTML, CSS, JavaScript
 
 ## 📊 GitHub Stats
 
