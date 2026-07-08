@@ -12,7 +12,7 @@
 
 <img align="right" alt="Coding Girl" width="350" src="https://media.giphy.com/media/LMcB8XospGZO8UQq87/giphy.gif">
 
-- 🌱 Learning **DSA, DBMS, AI**
+- 🌱 Learning **PYTHON, DSA, DBMS, AI**
 - 💻 Frontend Developer
 - ⚛️ React & Firebase Enthusiast
 - 🎓 MCA Graduate
