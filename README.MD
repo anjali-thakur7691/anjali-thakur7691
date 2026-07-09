@@ -54,7 +54,7 @@
 ## 🏆 GitHub Trophies
 
 <a href="https://github.com/ryo-ma/github-profile-trophy">
-  <img src="https://github-profile-trophy.vercel.app/?username=anjali-thakur7691" alt="anjali-thakur7691" />
+  <img src="🏆username=anjali-thakur7691" alt="anjali-thakur7691" />
 </a>
 ---
 
