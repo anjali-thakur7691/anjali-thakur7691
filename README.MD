@@ -57,7 +57,7 @@
 
 ## 🏆 GitHub Trophies
 
-![](https://github-profile-trophy.vercel.app/?username=anjali-thakur7691&theme=tokyonight&no-frame=true)
+[![trophy](https://github-profile-trophy.vercel.app/?username=anjali-thakur7691)](https://github.com/ryo-ma/github-profile-trophy)
 
 ---
 
