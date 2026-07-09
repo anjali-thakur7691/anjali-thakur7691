@@ -5,7 +5,6 @@
 <p align="center">
 <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=25&duration=3000&center=true&vCenter=true&width=700&lines=Frontend+Developer;MCA+Graduate;React+Developer;Learning+DSA+DBMS+AI;Building+Creative+Projects" />
 </p>
----
 
 ## 👩‍💻 About Me
 
@@ -42,7 +41,11 @@
 
 ## 📊 GitHub Stats
 
-[![Anjali's GitHub stats](https://github-readme-stats.vercel.app/api?username=anjali-thakur7691&show_icons=true&theme=radical)](https://github.com/anuraghazra/github-readme-stats)
+<div align="center">
+  <img src="https://res.cloudinary.com/anuraghazra/image/upload/v1594908242/logo_ccswme.svg" width="100px" alt="GitHub Readme Stats" />
+  <h1 style="font-size: 28px; margin: 10px 0;">GitHub Readme Stats</h1>
+  <p>Get dynamically generated GitHub stats on your READMEs!</p>
+</div>
 ---
 
 ## 🔥 GitHub Streak
